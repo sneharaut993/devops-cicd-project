@@ -1,7 +1,7 @@
 const http = require('http');
 
 const server = http.createServer((req, res) => {
-    res.write("Hello Sneha! CI/CD pipeline is working 🚀");
+    res.write("CI/CD pipeline deployed successfully")
     res.end();
 });
 
